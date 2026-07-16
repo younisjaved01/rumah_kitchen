@@ -1,0 +1,16 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder about-page image">
+  <defs>
+    <linearGradient id="grad-about-dishes" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#47603c" />
+      <stop offset="100%" stop-color="#241f1b" />
+    </linearGradient>
+    <radialGradient id="spot-about-dishes" cx="30%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#fbf3e6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#fbf3e6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#grad-about-dishes)" />
+  <rect width="1200" height="900" fill="url(#spot-about-dishes)" />
+  <circle cx="936" cy="630" r="180" fill="#fbf3e6" opacity="0.08" />
+  <circle cx="216" cy="675" r="110" fill="#e3a636" opacity="0.18" />
+</svg>

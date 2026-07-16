@@ -1,0 +1,24 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated placeholder dish artwork">
+  <defs>
+    <radialGradient id="bg-mee-goreng" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#fbf3e6" />
+      <stop offset="100%" stop-color="#f1e4cd" />
+    </radialGradient>
+    <linearGradient id="mound-mee-goreng" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8391c" />
+      <stop offset="100%" stop-color="#8c2a13" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg-mee-goreng)" />
+  <ellipse cx="450" cy="480" rx="288" ry="180" fill="#fbf3e6" stroke="#241f1b" stroke-opacity="0.08" stroke-width="10" />
+  <ellipse cx="450" cy="480" rx="207.35999999999999" ry="129.6" fill="none" stroke="#241f1b" stroke-opacity="0.06" stroke-width="4" />
+  <ellipse cx="450" cy="458.4" rx="149.76" ry="93.60000000000001" fill="url(#mound-mee-goreng)" />
+  <circle cx="611.4" cy="507.2" r="11.2" fill="#5f7a52" opacity="0.85" />
+    <circle cx="525.8" cy="573.1" r="8.0" fill="#e3a636" opacity="0.85" />
+    <circle cx="359.6" cy="512.9" r="7.9" fill="#5f7a52" opacity="0.85" />
+    <circle cx="304.2" cy="473.2" r="6.2" fill="#e3a636" opacity="0.85" />
+    <circle cx="395.1" cy="395.9" r="6.3" fill="#5f7a52" opacity="0.85" />
+    <circle cx="538.0" cy="447.2" r="11.5" fill="#e3a636" opacity="0.85" />
+  <path d="M 410 240 Q 390 190, 420 140" stroke="#241f1b" stroke-opacity="0.15" stroke-width="6" fill="none" stroke-linecap="round" />
+  <path d="M 460 250 Q 440 195, 475 150" stroke="#241f1b" stroke-opacity="0.12" stroke-width="6" fill="none" stroke-linecap="round" />
+</svg>
