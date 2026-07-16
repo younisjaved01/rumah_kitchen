@@ -1,0 +1,48 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated placeholder hero artwork of South-East Asian dishes">
+  <defs>
+    <linearGradient id="hero-mound-0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8391c" />
+      <stop offset="100%" stop-color="#8c2a13" />
+    </linearGradient>
+    <linearGradient id="hero-mound-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3a636" />
+      <stop offset="100%" stop-color="#c88a1f" />
+    </linearGradient>
+    <linearGradient id="hero-mound-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5f7a52" />
+      <stop offset="100%" stop-color="#47603c" />
+    </linearGradient>
+    <radialGradient id="hero-bg" cx="30%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="#8c2a13" />
+      <stop offset="100%" stop-color="#241f1b" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#hero-bg)" />
+  <g>
+      <ellipse cx="520" cy="720" rx="280" ry="162.39999999999998" fill="#fbf3e6" opacity="0.14" />
+      <ellipse cx="520" cy="720" rx="190.4" ry="112" fill="url(#hero-mound-0)" />
+      <circle cx="654.6" cy="757.5" r="5.3" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="538.4" cy="796.4" r="8.5" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="366.4" cy="725.7" r="10.0" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="401.2" cy="671.0" r="7.3" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="600.4" cy="654.3" r="9.9" fill="#fbf3e6" opacity="0.8" />
+    </g>
+    <g>
+      <ellipse cx="980" cy="560" rx="340" ry="197.2" fill="#fbf3e6" opacity="0.14" />
+      <ellipse cx="980" cy="560" rx="231.20000000000002" ry="136" fill="url(#hero-mound-1)" />
+      <circle cx="1143.7" cy="605.2" r="7.5" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="1024.0" cy="650.9" r="9.3" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="809.6" cy="598.5" r="7.8" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="860.5" cy="488.1" r="8.4" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="1064.2" cy="476.5" r="7.2" fill="#fbf3e6" opacity="0.8" />
+    </g>
+    <g>
+      <ellipse cx="1220" cy="900" rx="220" ry="127.6" fill="#fbf3e6" opacity="0.14" />
+      <ellipse cx="1220" cy="900" rx="149.60000000000002" ry="88" fill="url(#hero-mound-2)" />
+      <circle cx="1335.6" cy="917.9" r="10.4" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="1187.3" cy="958.2" r="8.5" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="1100.2" cy="908.4" r="9.1" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="1131.7" cy="858.6" r="7.6" fill="#fbf3e6" opacity="0.8" />
+      <circle cx="1309.7" cy="859.4" r="9.8" fill="#fbf3e6" opacity="0.8" />
+    </g>
+</svg>
